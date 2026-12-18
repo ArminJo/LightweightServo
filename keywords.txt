@@ -1,25 +1,59 @@
 #######################################
-# Syntax Coloring Map Servo
+# Syntax Coloring Map for LightweightServo
 #######################################
 
 #######################################
 # Datatypes (KEYWORD1)
 #######################################
-
-LeightweightServo	KEYWORD1
+LightweightServo	KEYWORD1
 
 #######################################
 # Methods and Functions (KEYWORD2)
 #######################################
-initLightweightServoPin9And10	KEYWORD2
-initLightweightServoPin9_10	KEYWORD2
+# LightweightServo class
+attach	KEYWORD2
+detach	KEYWORD2
+write	KEYWORD2
+writeMicroseconds	KEYWORD2
+
+# Functions for ATmega328 and ATmega2560
+initLightweightServoPins	KEYWORD2
+checkAndInitLightweightServoPin	KEYWORD2
+deinitLightweightServoPin	KEYWORD2
+writeLightweightServoPin	KEYWORD2
+writeMicrosecondsLightweightServoPin	KEYWORD2
 setLightweightServoPulseMicrosFor0And180Degree	KEYWORD2
-setLightweightServoPulse	KEYWORD2
-setLightweightServoPulsePin9	KEYWORD2
-setLightweightServoPulsePin10	KEYWORD2
-getMicrosFromDegree	KEYWORD2
-getDegreeFromMicros	KEYWORD2
+setLightweightServoRefreshRate	KEYWORD2
+DegreeToMicrosecondsLightweightServo	KEYWORD2
+MicrosecondsToDegreeLightweightServo	KEYWORD2
+
+# Functions only for ATmega328
+initLightweightServoPin9And10	KEYWORD2
+initLightweightServoPin9	KEYWORD2
+initLightweightServoPin10	KEYWORD2
+initLightweightServoPin9_10	KEYWORD2
+deinitLightweightServoPin9_10	KEYWORD2
+write9	KEYWORD2
+writeMicroseconds9	KEYWORD2
+writeMicroseconds9Direct	KEYWORD2
+write10	KEYWORD2
+writeMicroseconds10	KEYWORD2
+writeMicroseconds10Direct	KEYWORD2
+writeLightweightServo	KEYWORD2
+writeMicrosecondsLightweightServo	KEYWORD2
 
 #######################################
 # Constants (LITERAL1)
 #######################################
+DISABLE_SERVO_TIMER_AUTO_INITIALIZE	LITERAL1
+ISR_COUNT_DEFAULT	LITERAL1
+ISR_COUNT_FOR_20_MILLIS	LITERAL1
+ISR_COUNT_FOR_2_5_MILLIS	LITERAL1
+LIGHTWEIGHT_SERVO_CHANNEL_A_PIN	LITERAL1
+LIGHTWEIGHT_SERVO_CHANNEL_B_PIN	LITERAL1
+LIGHTWEIGHT_SERVO_CHANNEL_C_PIN	LITERAL1
+VERSION_LIGHTWEIGHT_SERVO	LITERAL1
+VERSION_LIGHTWEIGHT_SERVO_MAJOR	LITERAL1
+VERSION_LIGHTWEIGHT_SERVO_MINOR	LITERAL1
+VERSION_LIGHTWEIGHT_SERVO_PATCH	LITERAL1
+VERSION_LIGHTWEIGHT_SERVO_HEX	LITERAL1
